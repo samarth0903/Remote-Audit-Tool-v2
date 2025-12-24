@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 PS-Audity: Raspberry Pi Powered System Auditor
 PS-Audity is a portable, modular PowerShell forensic suite designed to be deployed via a Raspberry Pi USB Gadget (or standard flash drive). It automates the collection of critical system data—including network history, installed software, and USB device logs—running entirely from the external drive without installing agents on the target machine.
 Designed for system administrators and security auditors, this tool captures the "state" of a Windows machine and exports zero-dependency HTML reports in seconds.
@@ -48,3 +49,7 @@ User_Access_History.html: Recent failed login attempts and explicit credential u
 This tool is intended for authorized system administration, auditing, and educational purposes only. The user is responsible for ensuring they have permission to audit the target machine.
 📄 License
 This project is licensed under the MIT License.
+=======
+# Remote-Audit-Tool
+A portable PowerShell forensic suite designed for Raspberry Pi USB gadgets. Automatically captures OS details, installed software, network history, active connections, and security logs upon insertion. Features advanced USB registry forensics via C# injection. Generates instant, zero-dependency HTML reports. No installation required; plug &amp; pla
+>>>>>>> 4d0389e3eb231473344879c31957be88f669be9f
